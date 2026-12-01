@@ -13,4 +13,4 @@ cat > public/_headers <<'EOF'
 /.well-known/matrix/*
   Content-Type: application/json
     Access-Control-Allow-Origin: *
-    EOF
+EOF
